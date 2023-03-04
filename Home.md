@@ -10,6 +10,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - All weeks recordings on [Google Drive](https://drive.google.com/drive/u/0/folders/1fJPfOf8vkLEuyT45uqc8VutT4qw90Xh3)
 
 ### Week 1
+- Sessions: [Week 1 - Day 1](https://drive.google.com/file/d/15lLDRFfpd5EbHg3ZPH2NcyUytFdcShmk/view?usp=share_link)
 - [Swift Collection Types](https://docs.swift.org/swift-book/LanguageGuide/CollectionTypes.html)
 - [Swift Style Guide](https://google.github.io/swift)
 - [Git](https://www.javatpoint.com/git-commands#config-command)
