@@ -1,19 +1,20 @@
-Welcome to the e-store wiki!
+Welcome to the e-store wiki! its power by Banque Misr digital factory
 
 ![](https://i.ytimg.com/vi/XdKiLs-ndPU/hqdefault.jpg)
 
 ***
 ## To start
-Dokan is based on [Fake Store API](https://fakestoreapi.com/docs) and implementing this Figma [file](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community))
+e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implementing this Figma [file](https://www.figma.com/file/qlqfcxV2osGhV6xIHSoatM/E-Commerce-Mobile-Apps-%231-(Community))
 
 - The project is mainly using SPM as package manager. Thus, having a read in Swift Package Manager [docs](https://www.swift.org/package-manager/) will be very helpful 
-- All weeks recordings on [Google Drive](https://drive.google.com/drive/folders/1HAd6E6T7jM8XQ3CPHwHghPCIjzsn7h30)
+- All weeks recordings on [Google Drive](https://drive.google.com/drive/u/0/folders/1fJPfOf8vkLEuyT45uqc8VutT4qw90Xh3)
 
 ### Week 1
-- Sessions: Will be added later. 
 - [Swift Collection Types](https://docs.swift.org/swift-book/LanguageGuide/CollectionTypes.html)
 - [Swift Style Guide](https://google.github.io/swift)
-- [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+- [Git](https://www.javatpoint.com/git-commands#config-command)
+- [Conventional Commits](https://www.youtube.com/watch?v=XMqPHAq4xkQ)
+- [Solid](https://www.c-sharpcorner.com/UploadFile/damubetha/solid-principles-in-C-Sharp/)
 
 
 ### Week 2 
