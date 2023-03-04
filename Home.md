@@ -20,7 +20,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 ### Week 2 
 - Sessions: [will add]
-- [Project Layers Separation]
+- [Project Layers Separation](https://www.youtube.com/watch?v=AfCGqH4tLV4)
 - [Debugging with assert()](https://www.hackingwithswift.com/read/18/3/debugging-with-assert)
 - [Crashlytics iOS](https://firebase.google.com/docs/crashlytics/get-started?platform=ios)
 - [Running Custom Scripts During a Build](https://developer.apple.com/documentation/xcode/running-custom-scripts-during-a-build?changes=_8)
