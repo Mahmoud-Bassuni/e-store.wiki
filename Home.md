@@ -38,3 +38,10 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - [Clean Architecture with MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
 
 
+
+### Week 4
+- Sessions: [will add]
+- Reading List: [will add]
+- [SwiftGen Tutorial for iOS](https://www.raywenderlich.com/23709326-swiftgen-tutorial-for-ios)
+- [Dependency Injection](https://medium.com/sahibinden-technology/dependency-injection-in-swift-11756a07a064)
+- [Swinject](https://www.youtube.com/watch?v=9rT5TksdJ-8)
