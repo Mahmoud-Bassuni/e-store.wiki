@@ -19,15 +19,13 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 
 ### Week 2 
-- Sessions: [Week 2 - Day 1](https://youtu.be/ncey1TYaLOI) · [Week 2 - Day 2](https://youtu.be/Ck2JTsPO4r4)
+- Sessions: [will add]
+- [Project Layers Separation]
 - [Debugging with assert()](https://www.hackingwithswift.com/read/18/3/debugging-with-assert)
 - [Crashlytics iOS](https://firebase.google.com/docs/crashlytics/get-started?platform=ios)
-- [Datadog](https://www.datadoghq.com)
-- [Running Custom Scripts During a Build
-](https://developer.apple.com/documentation/xcode/running-custom-scripts-during-a-build?changes=_8)
+- [Running Custom Scripts During a Build](https://developer.apple.com/documentation/xcode/running-custom-scripts-during-a-build?changes=_8)
 - [SwiftLint](https://github.com/realm/SwiftLint)
-- [Embarce Swift Generics (WWDC22)](https://developer.apple.com/wwdc22/110352)
-- [Design protocol interfaces in Swift](https://developer.apple.com/videos/play/wwdc2022/110353)
+
 
 
 ### Week 3
