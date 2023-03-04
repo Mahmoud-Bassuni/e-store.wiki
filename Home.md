@@ -20,17 +20,21 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 ### Week 2 
 - Sessions: [will add]
+- Reading List: [The Basics](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics) . [Basic Operators](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/basicoperators). [Strings and Characters](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/stringsandcharacters)
 - [Clean Modular & Layers Separation](https://www.youtube.com/watch?v=AfCGqH4tLV4)
 - [Libraries & Frameworks](https://www.vadimbulavin.com/static-dynamic-frameworks-and-libraries)
 - [Debugging with assert()](https://www.hackingwithswift.com/read/18/3/debugging-with-assert)
 - [Crashlytics iOS](https://firebase.google.com/docs/crashlytics/get-started?platform=ios)
 - [Running Custom Scripts During a Build](https://developer.apple.com/documentation/xcode/running-custom-scripts-during-a-build?changes=_8)
-- [SwiftLint](https://github.com/realm/SwiftLint)
 
 
 
 ### Week 3
 - Sessions: [will add]
+- Reading List: [will add]
+- [Postman](https://www.postman.com/product/what-is-postman)
+- [git-fork](https://git-fork.com)
+- [SwiftLint](https://github.com/realm/SwiftLint)
 - [Clean Architecture with MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
 
 
