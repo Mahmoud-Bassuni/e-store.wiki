@@ -14,7 +14,6 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - [Swift Basic](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/aboutswift)
 - [Swift Style Guide](https://google.github.io/swift)
 - [Git](https://www.javatpoint.com/git-commands#config-command)
-- [Conventional Commits](https://www.youtube.com/watch?v=XMqPHAq4xkQ)
 - [Solid](https://www.c-sharpcorner.com/UploadFile/damubetha/solid-principles-in-C-Sharp/)
 
 
@@ -23,6 +22,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - Reading List: [The Basics](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics) . [Basic Operators](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/basicoperators). [Strings and Characters](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/stringsandcharacters)
 - [Clean Modular & Layers Separation](https://www.youtube.com/watch?v=AfCGqH4tLV4)
 - [Libraries & Frameworks](https://www.vadimbulavin.com/static-dynamic-frameworks-and-libraries)
+- [Conventional Commits](https://www.youtube.com/watch?v=XMqPHAq4xkQ)
 - [Debugging with assert()](https://www.hackingwithswift.com/read/18/3/debugging-with-assert)
 - [Crashlytics iOS](https://firebase.google.com/docs/crashlytics/get-started?platform=ios)
 - [Running Custom Scripts During a Build](https://developer.apple.com/documentation/xcode/running-custom-scripts-during-a-build?changes=_8)
