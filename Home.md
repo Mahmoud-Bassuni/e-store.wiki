@@ -26,6 +26,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - [Debugging with assert()](https://www.hackingwithswift.com/read/18/3/debugging-with-assert)
 - [Crashlytics iOS](https://firebase.google.com/docs/crashlytics/get-started?platform=ios)
 - [Running Custom Scripts During a Build](https://developer.apple.com/documentation/xcode/running-custom-scripts-during-a-build?changes=_8)
+- [SwiftLint](https://github.com/realm/SwiftLint)
 
 
 
@@ -34,7 +35,6 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - Reading List: [will add]
 - [Postman](https://www.postman.com/product/what-is-postman)
 - [git-fork](https://git-fork.com)
-- [SwiftLint](https://github.com/realm/SwiftLint)
 - [Clean Architecture with MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
 
 
