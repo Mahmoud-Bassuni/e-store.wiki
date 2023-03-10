@@ -18,7 +18,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 
 ### Week 2 
-- Sessions: [Week 2 - part 1](https://drive.google.com/file/d/1ynotWGUIHTPKqZmsAhaEdINfISjxZWl-/view?usp=share_link) · [Week 2 - part 2](https://drive.google.com/file/d/104YrHuQCbEQ5u9qrHtFKhhaXFzJ7krsU/view?usp=share_link) . [Week 2 - part 3](https://drive.google.com/file/d/1J1Vrk_K_qw7YHo4K_w-igRFF30P5cexw/view?usp=share_link) 
+- Sessions: [Week 2 - part 1](https://drive.google.com/file/d/1ynotWGUIHTPKqZmsAhaEdINfISjxZWl-/view?usp=share_link)    .   [Week 2 - part 2](https://drive.google.com/file/d/104YrHuQCbEQ5u9qrHtFKhhaXFzJ7krsU/view?usp=share_link)    .   [Week 2 - part 3](https://drive.google.com/file/d/1J1Vrk_K_qw7YHo4K_w-igRFF30P5cexw/view?usp=share_link) 
 - Reading List: [The Basics](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics) . [Basic Operators](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/basicoperators). [Strings and Characters](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/stringsandcharacters)
 - [Clean Modular & Layers Separation](https://www.youtube.com/watch?v=AfCGqH4tLV4)
 - [Libraries & Frameworks](https://www.vadimbulavin.com/static-dynamic-frameworks-and-libraries)
