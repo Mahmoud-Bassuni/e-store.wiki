@@ -32,7 +32,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 ### Week 3
 - Sessions: [will add]
-- Reading List: [will add]
+- Reading List: [Collection Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/collectiontypes) . [Control Flow](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/controlflow). [Functions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/functions)
 - [Postman](https://www.postman.com/product/what-is-postman)
 - [git-fork](https://git-fork.com)
 - [Clean Architecture with MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
