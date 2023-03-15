@@ -37,7 +37,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - [Postman](https://www.postman.com/product/what-is-postman)
 - [git-fork](https://git-fork.com)
 - [Clean Architecture with MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
-
+- [jira](https://jira.atlassian.com)
 
 
 ### Week 4
