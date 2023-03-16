@@ -31,7 +31,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 
 ### Week 3
-- Sessions: [Week 3 part 1] (https://drive.google.com/file/d/1sP-CJ1vsUB61laMdLy9OzwdmGu0fn5qm/view?usp=share_link)
+- Sessions: [Week 3 part 1](https://drive.google.com/file/d/1sP-CJ1vsUB61laMdLy9OzwdmGu0fn5qm/view?usp=share_link)
 - Reading List: [Collection Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/collectiontypes) . [Control Flow](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/controlflow). [Functions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/functions)
 - [HTTP Methods Types](https://assertible.com/blog/7-http-methods-every-web-developer-should-know-and-how-to-test-them)
 - [Postman](https://www.postman.com/product/what-is-postman)
