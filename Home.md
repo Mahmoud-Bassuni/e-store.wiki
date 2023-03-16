@@ -10,7 +10,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - All weeks recordings on [Google Drive](https://drive.google.com/drive/u/0/folders/1fJPfOf8vkLEuyT45uqc8VutT4qw90Xh3)
 
 ### Week 1
-- Sessions: [Week 1 - Day 1](https://drive.google.com/file/d/15lLDRFfpd5EbHg3ZPH2NcyUytFdcShmk/view?usp=share_link)
+- Sessions: [Week 1 - part 1](https://drive.google.com/file/d/15lLDRFfpd5EbHg3ZPH2NcyUytFdcShmk/view?usp=share_link)
 - [Swift Basic](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/aboutswift)
 - [Swift Style Guide](https://google.github.io/swift)
 - [Git](https://www.javatpoint.com/git-commands#config-command)
@@ -31,7 +31,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 
 ### Week 3
-- Sessions: [Week 3 part 1](https://drive.google.com/file/d/1sP-CJ1vsUB61laMdLy9OzwdmGu0fn5qm/view?usp=share_link)
+- Sessions: [Week 3 - part 1](https://drive.google.com/file/d/1sP-CJ1vsUB61laMdLy9OzwdmGu0fn5qm/view?usp=share_link)
 - Reading List: [Collection Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/collectiontypes) . [Control Flow](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/controlflow). [Functions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/functions)
 - [HTTP Methods Types](https://assertible.com/blog/7-http-methods-every-web-developer-should-know-and-how-to-test-them)
 - [Postman](https://www.postman.com/product/what-is-postman)
