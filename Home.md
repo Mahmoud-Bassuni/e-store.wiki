@@ -8,7 +8,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 - The project is mainly using SPM as package manager. Thus, having a read in Swift Package Manager [docs](https://www.swift.org/package-manager/) will be very helpful 
 - All weeks recordings on [Google Drive](https://drive.google.com/drive/u/0/folders/1fJPfOf8vkLEuyT45uqc8VutT4qw90Xh3)
-
+- All Tasks listed on [Jira] [https://banquemisrmentorship.atlassian.net/jira/core/projects/ES/board]
 ### Week 1
 - Sessions: [Week 1 - part 1](https://drive.google.com/file/d/15lLDRFfpd5EbHg3ZPH2NcyUytFdcShmk/view?usp=share_link)
 - [Swift Basic](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/aboutswift)
