@@ -44,6 +44,6 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - Sessions: [will add]
 - Reading List: [Closures](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures)
 - [Retain Cycle](https://vinodhswamy.medium.com/strong-cycle-retain-cycle-in-swift-f452f07518b2)
-- [SwiftGen Tutorial for iOS](https://www.raywenderlich.com/23709326-swiftgen-tutorial-for-ios)
+- [SwiftGen](https://github.com/SwiftGen/SwiftGen)
 - [Dependency Injection](https://medium.com/sahibinden-technology/dependency-injection-in-swift-11756a07a064)
 - [Swinject](https://www.youtube.com/watch?v=9rT5TksdJ-8)
