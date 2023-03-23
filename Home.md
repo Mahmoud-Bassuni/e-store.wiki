@@ -41,7 +41,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 
 ### Week 4
-- Sessions: [will add]
+- Sessions: [Week 4](https://drive.google.com/file/d/1Lrwje__bX_jnANhQO0PbHLyR91G6UgSu/view?usp=share_link)
 - Reading List: [Closures](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures)
 - [Retain Cycle](https://vinodhswamy.medium.com/strong-cycle-retain-cycle-in-swift-f452f07518b2)
 - [SwiftGen](https://github.com/SwiftGen/SwiftGen)
