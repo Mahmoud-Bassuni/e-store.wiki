@@ -44,6 +44,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - Sessions: [Week 4](https://drive.google.com/file/d/1Lrwje__bX_jnANhQO0PbHLyR91G6UgSu/view?usp=share_link)
 - Reading List: [Closures](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures)
 - [Retain Cycle](https://vinodhswamy.medium.com/strong-cycle-retain-cycle-in-swift-f452f07518b2)
+- [F.I.R.S.T principles of testing](https://medium.com/@tasdikrahman/f-i-r-s-t-principles-of-testing-1a497acda8d6)
 - [SwiftGen](https://github.com/SwiftGen/SwiftGen)
 - [Dependency Injection](https://medium.com/sahibinden-technology/dependency-injection-in-swift-11756a07a064)
 - [Swinject](https://www.youtube.com/watch?v=9rT5TksdJ-8)
