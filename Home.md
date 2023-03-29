@@ -52,6 +52,5 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - Sessions: 
 - Reading List: [Enumerations](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/enumerations)  .  [Structures and Classes](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/classesandstructures)  .  [Properties](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/properties)
 - [Dependency Injection](https://medium.com/sahibinden-technology/dependency-injection-in-swift-11756a07a064)
-- [Swinject](https://www.youtube.com/watch?v=9rT5TksdJ-8)
-- [Swinject github Project](https://github.com/Swinject/Swinject)
+- [Swinject tutorial](https://www.youtube.com/watch?v=9rT5TksdJ-8)   .   [Swinject github Project](https://github.com/Swinject/Swinject)
 - [git merge & rebase](https://www.youtube.com/watch?v=Tz6J-oYO-Xo)
