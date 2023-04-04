@@ -59,6 +59,6 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 ### Week 6
 - Sessions: [will add]
 - Reading List: [Methods](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/methods)  .  [Subscripts](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/subscripts)  .  [Inheritance](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/inheritance)
-- Xcode Template: [Xcode File Template](https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift/)(https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift)
+- Xcode Template: [Xcode File Template](https://johncodeos.com/how-to-create-custom-xcode-file-templates-using-swift)
 
 
