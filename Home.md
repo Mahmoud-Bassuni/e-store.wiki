@@ -63,3 +63,8 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - Router: [Router/Routing with MVVM](https://medium.com/@lalitkya31/ios-router-routing-with-mvvm-84ea115e15c6)
 
 
+### Week 7
+- Sessions: [will add]
+- Reading List: [Initialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/initialization)  .  [Deinitialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/deinitialization)  .  [Optional Chaining](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/optionalchaining)
+- UIScrollView English: [https://www.youtube.com/watch?v=aS7GUtcGKGk] .  [UIScrollView  Arabic](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
+
