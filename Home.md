@@ -66,5 +66,5 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 ### Week 7
 - Sessions: [will add]
 - Reading List: [Initialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/initialization)  .  [Deinitialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/deinitialization)  .  [Optional Chaining](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/optionalchaining)
-- UIScrollView English: [https://www.youtube.com/watch?v=aS7GUtcGKGk] .  [UIScrollView  Arabic](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
+- UIScrollView: [English video][https://www.youtube.com/watch?v=aS7GUtcGKGk] .  [Arabic video](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
 
