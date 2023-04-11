@@ -67,4 +67,5 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - Sessions: [will add]
 - Reading List: [Initialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/initialization)  .  [Deinitialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/deinitialization)  .  [Optional Chaining](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/optionalchaining)
 - UIScrollView: [English video](https://www.youtube.com/watch?v=aS7GUtcGKGk) .  [Arabic video](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
+- Custom View: [Creating a Custom View with xib](https://medium.com/@umairhassanbaig/ios-swift-creating-a-custom-view-with-xib-ace878cd41c5)
 
