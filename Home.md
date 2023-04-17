@@ -69,4 +69,5 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - UIScrollView: [English video](https://www.youtube.com/watch?v=aS7GUtcGKGk) .  [Arabic video](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
 - Custom View: [Custom View with xib](https://medium.com/@umairhassanbaig/ios-swift-creating-a-custom-view-with-xib-ace878cd41c5)
 - [Kingfisher](https://github.com/onevcat/Kingfisher)
+- [SwiftyMocky](https://github.com/MakeAWishFoundation/SwiftyMocky)
 - [An awesome list of Swift related guides](https://github.com/matteocrippa/awesome-swift)
