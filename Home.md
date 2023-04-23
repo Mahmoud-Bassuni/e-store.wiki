@@ -70,4 +70,5 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - Custom View: [Custom View with xib](https://medium.com/@umairhassanbaig/ios-swift-creating-a-custom-view-with-xib-ace878cd41c5)
 - [Kingfisher](https://github.com/onevcat/Kingfisher)
 - [SwiftyMocky](https://github.com/MakeAWishFoundation/SwiftyMocky)
+- [Uicollectionview Compositional Layout](https://mirror-medium.com/?m=https%3A%2F%2Fmedium.com%2F%40oradwan037%2Fthe-power-of-uicollectionview-compositional-layout-swift-uikit-ec2d817eb15c)
 - [An awesome list of Swift related guides](https://github.com/matteocrippa/awesome-swift)
