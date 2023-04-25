@@ -64,7 +64,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 
 ### Week 7
-- Sessions: [Week 7 part 1](https://drive.google.com/file/d/1Sxj1OcnGBDdXbXH6KfwLolHECqq8Ccxh/view?usp=share_link)  . [Week 7 part 2](https://drive.google.com/file/d/1n-xB_gXOKDXzdgtIgizW5pMrIp0dU8Wx/view?usp=share_link)
+- Sessions: [Week 7 part 1](https://drive.google.com/file/d/1Sxj1OcnGBDdXbXH6KfwLolHECqq8Ccxh/view?usp=share_link)  . [Week 7 part 2](https://drive.google.com/file/d/1n-xB_gXOKDXzdgtIgizW5pMrIp0dU8Wx/view?usp=share_link).    [Week 7 part 3](https://drive.google.com/file/d/1qDfbEBLDv0hlSa1WRUcYlEQ-vu-Or5TE/view?usp=share_link)  . [Week 7 part 4](https://drive.google.com/file/d/1AKBe0PDfne-mGzukvlxAwenxWR-8cOjc/view?usp=share_link)   
 - Reading List: [Initialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/initialization)  .  [Deinitialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/deinitialization)  .  [Optional Chaining](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/optionalchaining)
 - UIScrollView: [English video](https://www.youtube.com/watch?v=aS7GUtcGKGk) .  [Arabic video](https://www.youtube.com/watch?v=0kL1pxExkLM&t=314s)
 - Custom View: [Custom View with xib](https://medium.com/@umairhassanbaig/ios-swift-creating-a-custom-view-with-xib-ace878cd41c5)
