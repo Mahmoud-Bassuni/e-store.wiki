@@ -74,7 +74,7 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - [An awesome list of Swift related guides](https://github.com/matteocrippa/awesome-swift)
 
 
-### Week 9
+### Week 8
 - Sessions: 
 - Reading List: [Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling)  .  [Concurrency](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency)  .  [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
 - [What is iOS Concurrency - Mohamed Tarek | SwiftZilla | (عربي)](https://www.youtube.com/watch?v=lKFTmP5LOOE&list=PL-bAkONpcv2DciZ2vJUB5y3WeAHFa35Om)
