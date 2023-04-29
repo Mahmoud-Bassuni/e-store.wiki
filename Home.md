@@ -72,3 +72,8 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - [SwiftyMocky](https://github.com/MakeAWishFoundation/SwiftyMocky)
 - [Uicollectionview Compositional Layout](https://mirror-medium.com/?m=https%3A%2F%2Fmedium.com%2F%40oradwan037%2Fthe-power-of-uicollectionview-compositional-layout-swift-uikit-ec2d817eb15c)
 - [An awesome list of Swift related guides](https://github.com/matteocrippa/awesome-swift)
+
+
+### Week 9
+- Sessions: 
+- Reading List: [Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling)  .  [Concurrency](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency)  .  [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
