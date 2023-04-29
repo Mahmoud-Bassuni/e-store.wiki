@@ -80,3 +80,4 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - [What is iOS Concurrency - Mohamed Tarek | SwiftZilla | (عربي)](https://www.youtube.com/watch?v=lKFTmP5LOOE&list=PL-bAkONpcv2DciZ2vJUB5y3WeAHFa35Om)
 - [Actor](https://www.hackingwithswift.com/quick-start/concurrency/what-is-an-actor-and-why-does-swift-have-them)
 - [up and down casting in swift](https://www.educative.io/answers/what-is-up-and-down-casting-in-swift)
+- [the basics of rxswift](https://medium.com/ios-os-x-development/learn-and-master-%EF%B8%8F-the-basics-of-rxswift-in-10-minutes-818ea6e0a05b)
