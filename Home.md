@@ -77,4 +77,4 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 ### Week 9
 - Sessions: 
 - Reading List: [Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling)  .  [Concurrency](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency)  .  [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
-- Actor:  [https://www.hackingwithswift.com/quick-start/concurrency/what-is-an-actor-and-why-does-swift-have-them]
+- [Actor:](https://www.hackingwithswift.com/quick-start/concurrency/what-is-an-actor-and-why-does-swift-have-them)
