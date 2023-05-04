@@ -75,10 +75,15 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 
 
 ### Week 8
-- Sessions: 
+- Sessions: [Week 8](https://drive.google.com/file/d/1vKP_FRVAuGiuVcIp_mP4F4Mu_kpG7HsO/view?usp=share_link)
 - Reading List: [Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling)  .  [Concurrency](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency)  .  [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
 - [What is iOS Concurrency - Mohamed Tarek | SwiftZilla | (عربي)](https://www.youtube.com/watch?v=lKFTmP5LOOE&list=PL-bAkONpcv2DciZ2vJUB5y3WeAHFa35Om)
 - [Actor](https://www.hackingwithswift.com/quick-start/concurrency/what-is-an-actor-and-why-does-swift-have-them)
 - [up and down casting in swift](https://www.educative.io/answers/what-is-up-and-down-casting-in-swift)
 - [the basics of rxswift](https://medium.com/ios-os-x-development/learn-and-master-%EF%B8%8F-the-basics-of-rxswift-in-10-minutes-818ea6e0a05b)
 - [rxmarbles](https://rxmarbles.com)
+
+
+### Week 8
+- Sessions: [Week 9](https://drive.google.com/file/d/1VVM43A6W5jSddq3DEUXi6Vew6yKpCmj_/view?usp=share_link)
+
