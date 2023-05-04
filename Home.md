@@ -84,6 +84,6 @@ e-store is based on [Fake Store API](https://fakestoreapi.com/docs) and implemen
 - [rxmarbles](https://rxmarbles.com)
 
 
-### Week 8
+### Week 9
 - Sessions: [Week 9](https://drive.google.com/file/d/1VVM43A6W5jSddq3DEUXi6Vew6yKpCmj_/view?usp=share_link)
 
